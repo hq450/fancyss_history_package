@@ -132,3 +132,5 @@ cd3de47d0cec132ea726edc7a77844de fancyss_mtk_full_3.5.28.tar.gz
 462c52daa288be70807a70b36120da4e fancyss_mtk_lite_3.6.0.tar.gz
 78b18ddfb75a9f9a8d8c4d19e29b724e fancyss_mtk_full_3.6.1.tar.gz
 83cb4493c5548ebbf408395ac42dd072 fancyss_mtk_lite_3.6.1.tar.gz
+93af05e7a95dd0b48aa2e24f128dd6db fancyss_mtk_full_3.6.2.tar.gz
+f1645e4afba25f8b1bc4718de705c5f2 fancyss_mtk_lite_3.6.2.tar.gz

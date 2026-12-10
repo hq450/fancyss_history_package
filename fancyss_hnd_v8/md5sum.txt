@@ -132,3 +132,5 @@ e7ebb3ee346f0dcf5a714e73246febb6 fancyss_hnd_v8_lite_3.5.29.tar.gz
 5da225d428e3d09636973c92b85c5fd1 fancyss_hnd_v8_lite_3.6.0.tar.gz
 97cda4603896a7ba0d27b37b0675af31 fancyss_hnd_v8_full_3.6.1.tar.gz
 db540b0ce91b679a28dbc840ed118cc0 fancyss_hnd_v8_lite_3.6.1.tar.gz
+ff48a845721b0db534ef7a1e9ecbcd35 fancyss_hnd_v8_full_3.6.2.tar.gz
+9b5f666723affc1669735c54003fdf0c fancyss_hnd_v8_lite_3.6.2.tar.gz
