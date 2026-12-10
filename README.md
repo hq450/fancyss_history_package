@@ -176,7 +176,7 @@ tx：华硕天选青色皮肤
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=hq450/fancyss_history_package&type=Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=hq450/fancyss_history_package&type=Date)
 
 [^1]: RT-AC86U从384_81918_koolshare固件版本开始，使用的是asuswrt风格ui，而不是rog风格。
 
