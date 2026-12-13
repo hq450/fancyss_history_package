@@ -138,3 +138,5 @@ b39b76d4338bb87faf9538e7c7dedb7f fancyss_arm_lite_3.6.1.tar.gz
 b5fdf19f61552f5b09dbf14524debbb6 fancyss_arm_lite_3.6.3.tar.gz
 e71b89b5f95e3ee9f501ce7e17e09f48 fancyss_arm_full_3.6.4.tar.gz
 c5495125402d6226c035623b4575d194 fancyss_arm_lite_3.6.4.tar.gz
+bda3f6248336b10cbfbc3e40bc23b22f fancyss_arm_full_3.6.5.tar.gz
+d28925e7c6c97091d77e82077762b22c fancyss_arm_lite_3.6.5.tar.gz

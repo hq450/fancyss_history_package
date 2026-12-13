@@ -138,3 +138,5 @@ da897d87c3ba4724050f4e65736acdfb fancyss_qca_full_3.6.3.tar.gz
 5cb86e4d2b2a4b1504626d755820531f fancyss_qca_lite_3.6.3.tar.gz
 e09d98a7440a926930d1695628d8af6d fancyss_qca_full_3.6.4.tar.gz
 ae036d2adea3f81a9cc4718cc96c9a12 fancyss_qca_lite_3.6.4.tar.gz
+9497e2f1e544e59b4edf58f04c8e9f60 fancyss_qca_full_3.6.5.tar.gz
+8eeb70fef4ea5a99c34f615272bee200 fancyss_qca_lite_3.6.5.tar.gz
