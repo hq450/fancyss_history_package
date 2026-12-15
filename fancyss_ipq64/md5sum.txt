@@ -108,3 +108,5 @@ b76c516847d7c31b0db4737d6bd62b5b fancyss_ipq64_full_3.6.4.tar.gz
 a5e203bb0a554732e454829173596518 fancyss_ipq64_lite_3.6.5.tar.gz
 0ec610101af95c6c94ff0180660ec920 fancyss_ipq64_full_3.6.6.tar.gz
 a3c8a2d25f692ce149e735529e0d2acf fancyss_ipq64_lite_3.6.6.tar.gz
+06e9c4f9672895fd8a19fd3170220ff8 fancyss_ipq64_full_3.6.7.tar.gz
+37813450a4dae76d5f71cef359fdc60c fancyss_ipq64_lite_3.6.7.tar.gz
