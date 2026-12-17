@@ -146,3 +146,5 @@ eb5c54a14a0b10494ba76c919e34f7cb fancyss_hnd_lite_3.6.5.tar.gz
 1c60ce6807cdc7b1050a4bc00e9e9581 fancyss_hnd_lite_3.6.7.tar.gz
 c8a99e59319695754d2b30cad729ada7 fancyss_hnd_full_3.6.8.tar.gz
 ad47cb2b1a21a2043df7af746175e1f4 fancyss_hnd_lite_3.6.8.tar.gz
+e7694003fcb92ace3b27df4caf2bd7e8 fancyss_hnd_full_3.6.9.tar.gz
+8270eba30187abb742f8b7e00fc9df0f fancyss_hnd_lite_3.6.9.tar.gz
