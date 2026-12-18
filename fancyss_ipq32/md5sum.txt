@@ -114,3 +114,5 @@ a572d69e505d827eedb4bddc0ffaafb9 fancyss_ipq32_full_3.6.8.tar.gz
 21df1acfee48718d5c0fcb869dd5ed87 fancyss_ipq32_lite_3.6.8.tar.gz
 d92827f7d60b12bef6e1cd70cdcc60c5 fancyss_ipq32_full_3.6.9.tar.gz
 1ea153f500eb48a6349f89c66c1b76b2 fancyss_ipq32_lite_3.6.9.tar.gz
+a043d422836d995ddf13e48cee2215c6 fancyss_ipq32_full_3.6.10.tar.gz
+01e4995475089d6f5d8ce70bbae001ef fancyss_ipq32_lite_3.6.10.tar.gz
